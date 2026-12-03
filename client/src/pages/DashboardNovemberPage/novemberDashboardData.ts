@@ -89,7 +89,7 @@ const danger1: EventModule = {
 const tucao1: EventModule = {
   id: 'tucao1',
   type: '吐槽主播（一）',
-  title: '「T.容错」秽土重生：伽罗王旧身份争议',
+  title: '「T.容错」跨圈准入：伽罗王旧身份争议',
   icon: UserX,
   color: colors.accent,
   events: [
@@ -207,7 +207,7 @@ export const coreEventsData: CoreEvent[] = [
     id: 'event2',
     type: '吐槽主播（一）',
     labelColor: colors.accent,
-    title: 'T.容错「秽土重生」旧身份准入争议',
+    title: 'T.容错「跨圈准入」旧身份争议',
     icon: UserX,
     riskLevel: '🔥 吐槽主播（跨平台准入 · 历史承诺）',
     summary:
@@ -256,7 +256,7 @@ export const departmentRisks = [
     events: 2,
     status: '关注',
     description:
-      '沈少冒用梦响营标识盗用各家主播音/换脸（已核实为外部账号）；公司诉灏淼名誉权案撤诉争议，需区分公司与姜添本人的诉讼。',
+      '沈少冒用梦响营标识盗用各家主播音/换脸（已核实为外部账号）；公司诉灏淼名誉权案撤诉争议。下月重点：姜添个人名誉权案庭前准备，以及招募复盘、把旧争议查在首播前。',
   },
 ];
 
@@ -264,7 +264,7 @@ export const topProblems = [
   { tag: '破圈传播', color: colors.warning, content: '《声藏不露》半决赛，T.拾伍、T.黑夜等赛时连麦被指贬损评委，引发跨圈投诉' },
   { tag: '旧怨升级', color: colors.accent, content: 'T.九叔AI丑化T.哈哈引发粉丝争议至网暴及冲厅举报，T.瓶盖、T.梓洺随之卷入' },
   { tag: '外部侵权', color: colors.accent, content: 'T.沈少被密集投诉盗用多家主播音频及AI换脸（已核实为外部账号，冒用梦响营标识）' },
-  { tag: '秽土重生', color: colors.accent, content: '新生营T.容错被指为前斗鱼退网主播“伽罗王”，四年前的隐退表态再引争议' },
+  { tag: '跨圈准入', color: colors.accent, content: '新生营T.容错被指为前斗鱼退网主播“伽罗王”，四年前的隐退表态再引争议' },
   { tag: '主播恋情', color: colors.accent, content: '网传聊天记录引发T.木木墩与T.燚恋爱传闻，禁恋规则执行及单身人设受质疑' },
   { tag: '粉圈争议', color: colors.accent, content: 'T.耶律、T.鹿卡粉丝冲突引发辱骂及网暴举报，耶律方涉事粉丝被清退、管理受罚' },
   { tag: '诉讼推进', color: colors.secondary, content: '公司撤回对灏淼的名誉权诉讼引发姜添粉丝追问，已作程序性调整并将继续依法维权回应' },
@@ -275,24 +275,24 @@ export const tasks = [
     label: '赛前分寸',
     labelColor: colors.accent,
     meaning: '表达边界',
-    content: '跨圈赛事前，业务与参赛主播讲清点评赛果、评价嘉宾的分寸；有争议时先核对完整录屏，区分主播原话和观众弹幕，再回应具体投诉。',
-  },
-  {
-    label: '入营核验',
-    labelColor: colors.warning,
-    meaning: '历史承诺',
-    content: '对有跨平台经历的新主播，招募时核对原账号、历史公开承诺及履行凭证。容错一事宜先查清退款与入营申报，再确定对外说明。',
+    content: '跨圈赛事前讲清点评赛果、评价嘉宾的分寸；有争议先核对完整录屏，区分主播原话与弹幕。跨平台新人核对原账号、公开承诺及履行凭证；容错事先查清退款与入营申报。',
   },
   {
     label: '搭档边界',
-    labelColor: colors.danger,
+    labelColor: colors.warning,
     meaning: '关系治理',
-    content: '合体、解绑或恢复互动前约定公开表达边界，避免用私聊截图、AI恶搞或影射同事回应矛盾；辱骂、冲厅按具体行为处置。',
+    content: '合体、解绑或恢复互动前约定公开表达边界，避免私聊截图、AI恶搞或影射同事。辱骂、冲厅按具体行为处置；赛时回馈事先讲明，避免粉丝把消费当作表态条件。',
+  },
+  {
+    label: '投诉反馈',
+    labelColor: colors.danger,
+    meaning: '处置可见',
+    content: '大/小秘书按核实情况说明投诉是否成立、证据是否不足及已采取措施；尚无结论则约定下次反馈时间。不宜反复只答“已转交/静默不回复”；年度前复查多厅重复投诉与曾缓行事。',
   },
   {
     label: '诉讼重心',
     labelColor: colors.success,
     meaning: '法务跟进',
-    content: '公司撤诉后，尽早协助姜添选定对灏淼一案主办律师，庭前核对争议言论与证据，补齐关键材料并预演抗辩。',
+    content: '公司撤诉后倾斜姜添对灏淼个人诉讼：尽早选定出庭律师，逐条备证、补齐薄弱材料，庭前模拟对方抗辩；沈少冒用标识按日常品牌版权事项另行跟进。',
   },
 ];

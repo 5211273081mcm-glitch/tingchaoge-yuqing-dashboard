@@ -476,11 +476,13 @@ const DashboardNovemberPage: React.FC = () => {
                   本月核心结论
                 </div>
                 <p className="text-sm leading-relaxed" style={{ color: colors.textMuted }}>
-                  11月舆情压力较10月<span style={{ color: colors.warning }}>略有回升</span>，明显高于去年同期。全月记录81起，压力集中在下旬；《声藏不露》连麦争议单项风险值约占全月一半。跨圈合作与跨平台招募都把听潮阁推到需要作出解释的位置：
-                  <span style={{ color: colors.accent }}>拾伍/黑夜赛时连麦跨圈投诉</span>
-                  与
-                  <span style={{ color: colors.accent }}>容错旧身份准入质疑</span>
-                  构成本月主轴，组合纠纷与撤诉追问在年度赛前仍有延续条件。
+                  11月两起跨圈争议先后找上听潮阁：对外
+                  <span style={{ color: colors.accent }}>拾伍/黑夜赛时言论</span>
+                  反应最强；对内最该先查清
+                  <span style={{ color: colors.accent }}>容错如何入会</span>
+                  ，并尽早准备
+                  <span style={{ color: colors.warning }}>姜添对灏淼的个人诉讼</span>
+                  。全月记录81起，压力集中在下旬，《声藏不露》连麦争议单项风险值约占一半。招募回查与诉讼庭前准备，将直接关系到在营旧争议排查与头部主播后续经营。
                 </p>
               </div>
             </div>
