@@ -10,12 +10,14 @@ import DashboardJulyPage from './pages/DashboardJulyPage/DashboardJulyPage';
 import DashboardAugustPage from './pages/DashboardAugustPage/DashboardAugustPage';
 import DashboardSeptemberPage from './pages/DashboardSeptemberPage/DashboardSeptemberPage';
 import DashboardOctoberPage from './pages/DashboardOctoberPage/DashboardOctoberPage';
+import DashboardNovemberPage from './pages/DashboardNovemberPage/DashboardNovemberPage';
 
 const RoutesComponent = () => {
   return (
     <Routes>
       <Route element={<Layout />}>
-        <Route index element={<DashboardOctoberPage />} />
+        <Route index element={<DashboardNovemberPage />} />
+        <Route path="/november" element={<DashboardNovemberPage />} />
         <Route path="/october" element={<DashboardOctoberPage />} />
         <Route path="/september" element={<DashboardSeptemberPage />} />
         <Route path="/august" element={<DashboardAugustPage />} />
